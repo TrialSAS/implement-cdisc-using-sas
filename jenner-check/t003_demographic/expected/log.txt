@@ -1,0 +1,19 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library SOURCE assigned path=/tmp/work/r_3201f7f73aeb403d86b3566e02da733b/work/83a82d98-cb69-4525-88c8-c5bb57346e70.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT trt defined (2 ranges).
+NOTE: FORMAT gender defined (2 ranges).
+NOTE: FORMAT race defined (3 ranges).
+NOTE: DATA source.demographic
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote source.demographic (12 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=source.demographic
+
+NOTE: PROC PRINT completed: 12 observations printed, 7 variables

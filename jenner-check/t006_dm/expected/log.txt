@@ -1,0 +1,205 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library SOURCE assigned path=/tmp/work/r_c4d880aa094c4abda214c6e35b457302/work/9ec9f420-1beb-4c5f-b77a-91377ccff477.
+NOTE: Library LIBRARY assigned path=/tmp/work/r_c4d880aa094c4abda214c6e35b457302/work/9ec9f420-1beb-4c5f-b77a-91377ccff477.
+NOTE: Library TARGET assigned path=/tmp/work/r_c4d880aa094c4abda214c6e35b457302/work/9ec9f420-1beb-4c5f-b77a-91377ccff477.
+NOTE: PROC FORMAT library=LIBRARY
+
+NOTE: FORMAT sex_demographic_gender defined (3 ranges).
+NOTE: FORMAT race_demographic_race defined (3 ranges).
+NOTE: FORMAT armcd_demographic_trt defined (2 ranges).
+NOTE: FORMAT arm_demographic_trt defined (2 ranges).
+NOTE: Option FMTSEARCH changed to LIBRARY.
+NOTE: DATA source.demographic
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote source.demographic (6 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA source.dosing
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote source.dosing (10 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _temp
+
+NOTE: Processing inline DATALINES (23 lines)
+
+NOTE: Read 23 rows from DATALINES.
+NOTE: Wrote _temp (23 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _temp
+
+
+NOTE: Read 23 rows from _temp.
+NOTE: Wrote _temp (23 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=_temp
+
+NOTE: Read 23 rows from _temp.
+NOTE: Wrote _temp (23 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 23 rows from _temp.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA EMPTY_DM
+
+
+NOTE: Wrote EMPTY_DM (0 rows, 23 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=source.dosing
+
+NOTE: Read 10 rows from source.dosing.
+NOTE: Wrote dosing (10 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA dosing
+
+
+NOTE: Read 10 rows from dosing.
+NOTE: Wrote dosing (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=source.demographic
+
+NOTE: Read 6 rows from source.demographic.
+NOTE: Wrote demographic (6 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA demog_dose
+
+NOTE: Stream 1 processed 6 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 6 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote demog_dose (6 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option MISSING changed to  .
+NOTE: DATA dm
+
+
+NOTE: Read 0 rows from EMPTY_DM.
+NOTE: Read 6 rows from demog_dose.
+NOTE: Wrote dm (6 rows, 37 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _temp
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote _temp (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _temp
+
+
+NOTE: Read 10 rows from _temp.
+NOTE: Wrote _temp (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=_temp
+
+NOTE: Read 10 rows from _temp.
+NOTE: Wrote _temp (10 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 10 rows from _temp.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA EMPTY_SUPPDM
+
+
+NOTE: Wrote EMPTY_SUPPDM (0 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA suppdm
+
+
+NOTE: Read 0 rows from EMPTY_SUPPDM.
+NOTE: Read 6 rows from dm.
+NOTE: Wrote suppdm (8 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _temp
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote _temp (2 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=_temp
+
+NOTE: Read 2 rows from _temp.
+NOTE: Wrote _temp (2 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 2 rows from _temp.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=dm
+
+NOTE: Read 6 rows from dm.
+NOTE: Wrote target.dm (6 rows, 23 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA _temp
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote _temp (6 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=_temp
+
+NOTE: Read 6 rows from _temp.
+NOTE: Wrote _temp (6 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 6 rows from _temp.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=suppdm
+
+NOTE: Read 8 rows from suppdm.
+NOTE: Wrote target.suppdm (8 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=target.dm
+
+NOTE: PROC PRINT completed: 6 observations printed, 11 variables
+NOTE: PROC PRINT data=target.suppdm
+
+NOTE: PROC PRINT completed: 8 observations printed, 10 variables

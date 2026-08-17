@@ -1,0 +1,5 @@
+                           DMSORTSTRING built by make_sort_order (implement-cdisc-using-sas)
+
+     sortstring
+STUDYID USUBJID
+

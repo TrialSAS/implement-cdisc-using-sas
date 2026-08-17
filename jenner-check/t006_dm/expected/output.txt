@@ -1,0 +1,22 @@
+                                       SDTM target.dm (implement-cdisc-using-sas)
+
+USUBJID  SUBJID     RFSTDTC  AGE   AGEU  SEX                       RACE    ARMCD                  ARM  SITEID  COUNTRY
+UNI101   101     2010-04-02   36  YEARS  M    ASIAN                      PLACEBO  Placebo              100     USA
+UNI102   102     2010-02-13   63  YEARS  F    WHITE                      ALG123   Analgezia HCL 30 mg  100     USA
+UNI103   103     2010-05-16   31  YEARS  M    BLACK OR AFRICAN AMERICAN  ALG123   Analgezia HCL 30 mg  100     USA
+UNI104   104     2010-01-02   37  YEARS  F    WHITE                      PLACEBO  Placebo              100     USA
+UNI105   105     2010-04-20   31  YEARS  M    ASIAN                      ALG123   Analgezia HCL 30 mg  100     USA
+UNI106   106     2010-04-01   32  YEARS  F    WHITE                      PLACEBO  Placebo              100     USA
+
+                                     SDTM target.suppdm (implement-cdisc-using-sas)
+
+STUDYID  RDOMAIN  USUBJID  IDVAR  IDVARVAL     QNAM              QLABEL        QVAL       QORIG  QEVAL
+XYZ123   DM       UNI101                    RACEOTH  Race, Other         LAOTIAN     CRF Page 1
+XYZ123   DM       UNI101                    RANDDTC  Randomization Date  2010-04-02  CRF Page 1
+XYZ123   DM       UNI102                    RANDDTC  Randomization Date  2010-02-13  CRF Page 1
+XYZ123   DM       UNI103                    RANDDTC  Randomization Date  2010-05-16  CRF Page 1
+XYZ123   DM       UNI104                    RANDDTC  Randomization Date  2010-01-02  CRF Page 1
+XYZ123   DM       UNI105                    RACEOTH  Race, Other         CHINESE     CRF Page 1
+XYZ123   DM       UNI105                    RANDDTC  Randomization Date  2010-04-20  CRF Page 1
+XYZ123   DM       UNI106                    RANDDTC  Randomization Date  2010-04-01  CRF Page 1
+

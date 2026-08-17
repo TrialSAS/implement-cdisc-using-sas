@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_make_sdtm_dy",
+  "source_file": "macros/make_sdtm_dy.sas",
+  "source_blob_sha": "71537f0b09d62c2db4469e5135c15f87c65531f8",
+  "source_commit": "2083bba07873c6676862e16afce6b0db3c2c41a2",
+  "notes": "make_sdtm_dy.sas has no callers in the repo. This bundle keeps the %make_sdtm_dy definition verbatim and adds a caller using the exact refdate=RFSTDTC/date=LBDTC example from the macro's own header comment, against lab-visit dates shaped like appendix-a/labs.sas subject 101 (baseline/3-month/6-month visits)."
+}

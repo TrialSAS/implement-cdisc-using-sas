@@ -1,0 +1,33 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA _temp
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote _temp (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=_temp
+
+NOTE: Read 6 rows from _temp.
+NOTE: Wrote _temp (2 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 2 rows from _temp.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+DMSORTSTRING=STUDYID USUBJID
+NOTE: DATA dm_sort_check
+
+
+NOTE: Wrote dm_sort_check (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=dm_sort_check
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables

@@ -1,0 +1,7 @@
+                             SDTM LBDY derived by make_sdtm_dy (implement-cdisc-using-sas)
+
+   usubjid     rfstdtc       lbdtc  LBDY
+XYZ123-101  2010-04-02  2010-04-02     1
+XYZ123-101  2010-04-02  2010-07-03    93
+XYZ123-101  2010-04-02  2010-10-10   192
+

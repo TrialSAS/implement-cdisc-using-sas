@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA lb
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote lb (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lb_dy
+
+
+NOTE: Read 3 rows from lb.
+NOTE: Wrote lb_dy (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=lb_dy
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables

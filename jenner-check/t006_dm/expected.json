@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T22:50:18+00:00",
+  "_captured_run_id": "r_c4d880aa094c4abda214c6e35b457302",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote target.dm (6 rows, 23 columns).",
+    "NOTE: Wrote target.suppdm (8 rows, 10 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 11 variables",
+    "NOTE: PROC PRINT completed: 8 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

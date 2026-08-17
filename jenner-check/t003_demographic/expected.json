@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T22:27:36+00:00",
+  "_captured_run_id": "r_3201f7f73aeb403d86b3566e02da733b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT trt defined (2 ranges).",
+    "NOTE: FORMAT gender defined (2 ranges).",
+    "NOTE: FORMAT race defined (3 ranges).",
+    "NOTE: Wrote source.demographic (12 rows, 10 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

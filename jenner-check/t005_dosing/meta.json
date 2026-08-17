@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_dosing",
+  "source_file": "appendix-a/dosing.sas",
+  "source_blob_sha": "6e062830e1ac3251f9386604a15a277d80e9cd79",
+  "source_commit": "2083bba07873c6676862e16afce6b0db3c2c41a2",
+  "notes": "Adapted from appendix-a/dosing.sas. The %include \"C:\\common.sas\" and its external SOURCE libname were replaced with a local WORK-backed libname; the INPUT column spec, MDY() date construction, and PROC CONTENTS/PROC PRINT are unchanged. Trimmed to the first 11 dosing intervals (subjects 101-106) of the same synthetic teaching data used in appendix-a/dosing.sas."
+}

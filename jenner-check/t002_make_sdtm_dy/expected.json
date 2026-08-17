@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T22:25:03+00:00",
+  "_captured_run_id": "r_439cb98828fa433e80a6bf2daa011d38",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA lb",
+    "NOTE: Wrote lb (3 rows, 3 columns).",
+    "NOTE: DATA lb_dy",
+    "NOTE: Wrote lb_dy (3 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

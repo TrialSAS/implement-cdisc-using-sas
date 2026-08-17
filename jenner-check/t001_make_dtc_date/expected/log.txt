@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option MISSING changed to  .
+NOTE: DATA subjects
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote subjects (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dm_dates
+
+
+NOTE: Read 4 rows from subjects.
+NOTE: Wrote dm_dates (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=dm_dates
+
+NOTE: PROC PRINT completed: 4 observations printed, 4 variables

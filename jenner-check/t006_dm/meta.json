@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_dm",
+  "source_file": "DM.sas",
+  "source_blob_sha": "893a5a210e534b83de415ee8529b17e80996c15a",
+  "source_commit": "2083bba07873c6676862e16afce6b0db3c2c41a2",
+  "notes": "The repo's primary script: builds SDTM DM and SUPPDM from raw demographic/dosing data. Two input substitutions were needed (DM.sas's own derivation logic -- studyid/domain/usubjid/rfstdtc/age/sex/race/arm assignments -- is unchanged): (1) %include and D:\\SASShare\\... libnames replaced with local WORK-backed libnames; (2) macros/make_empty_dataset.sas (blob 482adb6f) and macros/make_sort_order.sas (blob 776ed5f4) are copied verbatim but their PROC IMPORT (dbms=excelcs against SDTM_METADATA.xlsx) is skipped and _temp is instead built from an inline DATA step carrying the real DOMAIN/VARNUM/VARIABLE/TYPE/LENGTH/KEYSEQUENCE rows read directly out of appendix-a/SDTM_METADATA.xlsx's VARIABLE_METADATA sheet for DM (23 vars) and SUPPDM (10 vars). The format library (sex/race/armcd/arm) is built the same way from the workbook's CODELISTS sheet instead of macros/make_codelist_formats.sas's own PROC IMPORT. Source data is a 6-subject subset of appendix-a/demographic.sas (blob a14ddff8) and appendix-a/dosing.sas (blob 6e062830), the same synthetic teaching data (subjects 101-106)."
+}

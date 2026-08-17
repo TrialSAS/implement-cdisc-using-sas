@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_make_dtc_date",
+  "source_file": "macros/make_dtc_date.sas",
+  "source_blob_sha": "cf9cb4ec03d41513ef5c2fc10ad677915e3078c3",
+  "source_commit": "2083bba07873c6676862e16afce6b0db3c2c41a2",
+  "notes": "make_dtc_date.sas has no callers in the repo (a bare macro library entry). This bundle keeps the %make_dtc_date definition verbatim and adds a small caller shaped like the repo's own DM.sas/demographic.sas fields (subject, dob, randdt, icdate) to build BRTHDTC/RANDDTC (full date) and RFICDTC (year+month, exercising the macro's partial-date branch)."
+}

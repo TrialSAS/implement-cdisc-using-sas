@@ -1,0 +1,41 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: source.dosing
+Observations:  11
+Variables:     11
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format     Label
+---  ---------  ----  -----  ---------  ------------------------
+  1  dailydose   Num      8             Daily dose taken (pills)
+  2  enddd       Num      8             Day of End Dose
+  3  enddt       Num      8  MMDDYY10.  Dosing end date
+  4  endmm       Num      8             Month of End Dose
+  5  endyy       Num      8             Year of End Dose
+  6  startdd     Num      8             Day of Start Dose
+  7  startdt     Num      8  MMDDYY10.  Dosing start date
+  8  startmm     Num      8             Month of Start Dose
+  9  startyy     Num      8             Year of Start Dose
+ 10  subject     Num      8             Subject Number
+ 11  uniqueid   Char      8             Company Wide Subject ID
+
+-------------------------------------------------------------------------------
+
+                                     SDTM source.dosing (implement-cdisc-using-sas)
+
+Subject Number  Dosing start date  Dosing end date  Daily dose taken (pills)
+           101         04/02/2010       07/26/2010                         2
+           101         07/31/2010       10/10/2010                         3
+           102         02/13/2010       03/20/2010                         2
+           102         03/25/2010       08/10/2010                         1
+           103         05/16/2010       11/14/2010                         1
+           104         01/02/2010       01/10/2010                         2
+           104         01/15/2010       05/25/2010                         1
+           104         05/26/2010       07/04/2010                         2
+           105         04/20/2010       07/20/2010                         2
+           105         07/21/2010       10/19/2010                         1
+           106         04/01/2010       10/10/2010                         2
+

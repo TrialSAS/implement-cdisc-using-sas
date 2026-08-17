@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_make_sort_order",
+  "source_file": "macros/make_sort_order.sas",
+  "source_blob_sha": "776ed5f4c2263107b79b06c1459ea87ece550770",
+  "source_commit": "2083bba07873c6676862e16afce6b0db3c2c41a2",
+  "notes": "The macro's own PROC IMPORT (dbms=excelcs against SDTM_METADATA.xlsx) needs Excel PC Files Server, so the import is skipped and replaced with an inline DATA step carrying the DOMAIN/VARIABLE/KEYSEQUENCE columns the workbook's VARIABLE_METADATA sheet defines for the DM domain (STUDYID keyseq=1, USUBJID keyseq=2, matching DM.sas's own %make_sort_order(...,dataset=DM) call). The PROC SORT and CALL SYMPUTX loop that build DMSORTSTRING are the macro's own logic, unchanged."
+}

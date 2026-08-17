@@ -1,0 +1,16 @@
+                                  SDTM source.demographic (implement-cdisc-using-sas)
+
+Subject Number  Treatment  Gender   Race  Oher Race Specify  Date of Birth  Randomization Date
+           101    Placebo    Male  Other  LAOTIAN               02/05/1974          04/02/2010
+           102     Active  Female  White                        11/02/1946          02/13/2010
+           103     Active    Male  Black                        05/01/1979          05/16/2010
+           104    Placebo  Female  White                        05/01/1972          01/02/2010
+           105     Active    Male  Other  CHINESE               03/02/1979          04/20/2010
+           106    Placebo  Female  White                        05/01/1977          04/01/2010
+           201     Active    Male  Other  JAPANESE              04/28/1949          06/11/2010
+           202    Placebo  Female  White                        01/13/1967          02/23/2010
+           203     Active    Male  Black                        01/01/1971          06/10/2010
+           204    Placebo  Female  White                        04/17/1950          02/03/2010
+           205     Active    Male  Other  HMONG                 05/13/1978          04/13/2010
+           206     Active  Female  White                        02/09/1948          07/01/2010
+

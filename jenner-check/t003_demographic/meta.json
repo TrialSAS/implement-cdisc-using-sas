@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_demographic",
+  "source_file": "appendix-a/demographic.sas",
+  "source_blob_sha": "a14ddff86f58596c63dc8fa3b4791c5495df80e6",
+  "source_commit": "2083bba07873c6676862e16afce6b0db3c2c41a2",
+  "notes": "Adapted from appendix-a/demographic.sas. The %include \"C:\\common.sas\" and its external SOURCE libname were replaced with a local WORK-backed libname; PROC FORMAT definitions, LABEL/INPUT specs and DATALINES are unchanged. Trimmed to the first two sites (12 of 56 subjects) of the same synthetic teaching data (fabricated pain-study subjects UNI101-UNI206; no real patient data)."
+}

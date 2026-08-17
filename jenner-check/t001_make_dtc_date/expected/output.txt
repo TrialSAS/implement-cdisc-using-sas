@@ -1,0 +1,8 @@
+                         SDTM --DTC dates derived by make_dtc_date (implement-cdisc-using-sas)
+
+   usubjid     brthdtc     randdtc  rficdtc
+XYZ123-101  1974-02-05  2010-04-02  2010-03
+XYZ123-102  1946-11-02  2010-02-13  2010-02
+XYZ123-105  1979-03-02  2010-04-20  2010-04
+XYZ123-205  1978-05-13  2010-04-13  2010-04
+
